@@ -1,0 +1,142 @@
+{
+  "players": [
+    {
+      "id": "player_001",
+      "username": "ShadowBlade",
+      "elo": 1450,
+      "level": 32,
+      "win_rate": 0.58,
+      "matches_played": 245,
+      "avg_kill_death": 1.8,
+      "wallet": "0x1a2b3c4d5e6f7890abcdef1234567890abcdef01",
+      "tokens_earned": 3200,
+      "smurf_score": 0.12
+    },
+    {
+      "id": "player_002",
+      "username": "CryptoKnight",
+      "elo": 1480,
+      "level": 35,
+      "win_rate": 0.55,
+      "matches_played": 310,
+      "avg_kill_death": 1.6,
+      "wallet": "0x2b3c4d5e6f7890abcdef1234567890abcdef0123",
+      "tokens_earned": 4100,
+      "smurf_score": 0.08
+    },
+    {
+      "id": "player_003",
+      "username": "TokenSlayer",
+      "elo": 1520,
+      "level": 40,
+      "win_rate": 0.62,
+      "matches_played": 420,
+      "avg_kill_death": 2.1,
+      "wallet": "0x3c4d5e6f7890abcdef1234567890abcdef012345",
+      "tokens_earned": 5800,
+      "smurf_score": 0.05
+    },
+    {
+      "id": "player_004",
+      "username": "NovaMiner",
+      "elo": 1380,
+      "level": 22,
+      "win_rate": 0.48,
+      "matches_played": 130,
+      "avg_kill_death": 1.2,
+      "wallet": "0x4d5e6f7890abcdef1234567890abcdef01234567",
+      "tokens_earned": 1500,
+      "smurf_score": 0.35
+    },
+    {
+      "id": "player_005",
+      "username": "PhantomAce",
+      "elo": 1600,
+      "level": 45,
+      "win_rate": 0.67,
+      "matches_played": 580,
+      "avg_kill_death": 2.4,
+      "wallet": "0x5e6f7890abcdef1234567890abcdef0123456789",
+      "tokens_earned": 7200,
+      "smurf_score": 0.03
+    },
+    {
+      "id": "player_006",
+      "username": "GhostFarmer",
+      "elo": 1200,
+      "level": 8,
+      "win_rate": 0.82,
+      "matches_played": 45,
+      "avg_kill_death": 3.5,
+      "wallet": "0x6f7890abcdef1234567890abcdef012345678901",
+      "tokens_earned": 900,
+      "smurf_score": 0.89
+    }
+  ],
+  "matches": [
+    {
+      "id": "match_001",
+      "player_a": "player_001",
+      "player_b": "player_002",
+      "winner": "player_001",
+      "duration_seconds": 420,
+      "elo_diff": 30,
+      "reward_tokens": 50,
+      "fairness_score": 0.92
+    },
+    {
+      "id": "match_002",
+      "player_a": "player_003",
+      "player_b": "player_004",
+      "winner": "player_003",
+      "elo_diff": 140,
+      "duration_seconds": 180,
+      "reward_tokens": 35,
+      "fairness_score": 0.61
+    },
+    {
+      "id": "match_003",
+      "player_a": "player_005",
+      "player_b": "player_006",
+      "winner": "player_006",
+      "elo_diff": 400,
+      "duration_seconds": 95,
+      "reward_tokens": 80,
+      "fairness_score": 0.25
+    },
+    {
+      "id": "match_004",
+      "player_a": "player_001",
+      "player_b": "player_003",
+      "winner": "player_003",
+      "elo_diff": 70,
+      "duration_seconds": 540,
+      "reward_tokens": 45,
+      "fairness_score": 0.85
+    },
+    {
+      "id": "match_005",
+      "player_a": "player_002",
+      "player_b": "player_005",
+      "winner": "player_005",
+      "elo_diff": 120,
+      "duration_seconds": 310,
+      "reward_tokens": 40,
+      "fairness_score": 0.72
+    }
+  ],
+  "elo_config": {
+    "k_factor": 32,
+    "base_elo": 1200,
+    "max_elo": 3000,
+    "decay_rate": 0.02,
+    "placement_matches": 10
+  },
+  "reward_config": {
+    "base_reward": 30,
+    "win_bonus": 20,
+    "streak_multiplier": 1.5,
+    "max_daily_tokens": 500,
+    "exploit_threshold": 0.7
+  }
+}
